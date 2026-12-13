@@ -1,3 +1,7 @@
+<!-- Hi contributor, here are a few quick rules for your PR:
+We require a single-commit PR so we don't have to rewrite your git history
+or dig through multiple commits if a regression happens. -->
+
 ## Related issue
 
 <!-- Our software factory relies on a linked issue for every PR.
