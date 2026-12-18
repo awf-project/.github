@@ -1,0 +1,6 @@
+tower: warning — no .towerignore found at /home/pocky/Sites/awf-project/.github; indexing all non-hidden files. Run `tower init` to scaffold one.
+tower: daemon listening on /home/pocky/Sites/awf-project/.github/.tower/daemon.sock
+tower: reconciled index — 2 added, 0 removed, 0 unchanged
+tower: filesystem watcher active on /home/pocky/Sites/awf-project/.github
+tower: loaded 36 extension tool(s) from [/home/pocky/.local/share/tower/extensions, /home/pocky/Sites/awf-project/.github/.tower/extensions]
+tower: daemon shutting down
